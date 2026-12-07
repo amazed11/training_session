@@ -8,10 +8,14 @@
   <body>
     <h1>Payment From Auth</h1>
     <button onclick="paynow()">Pay now</button>
+    <button onclick="clear()">Clear</button>
   </body>
   <script>
     function paynow() {
       const key = process.env.AWS_SECRET;
+    }
+    function clear() {
+      console.log("Cleared");
     }
   </script>
 </html>
