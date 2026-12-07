@@ -1,0 +1,13 @@
+# .env
+# .env.prod
+# .env.staging
+
+.env*
+!.env.testing
+
+node_modules
+
+public/photo.jpg
+
+
+
